@@ -101,10 +101,9 @@ function Slots:payout()
         end
     end
 
-    pq(scoring_symbols)
-
     win_val = 0
     
+    -- TODO: immplement this for diagonals (and restrict betting to per-line max)
     for _,line in pairs(scoring_symbols) do
         prev_sym = nil
         for ix,sym in pairs(line) do
