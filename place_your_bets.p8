@@ -6,6 +6,8 @@ __lua__
 #include UI/button.p8
 #include UI/gamesquare.p8
 #include controls/cursor.p8
+#include games/cards.p8
+#include games/blackjack.p8
 #include games/slots.p8
 #include games/turtles.p8
 #include debug/pq.p8

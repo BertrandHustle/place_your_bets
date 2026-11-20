@@ -1,9 +1,9 @@
 Blackjack = {
-    dealer_hand = {}
-    dealer_total = 0
-    player_hand = {}
-    player_total = 0
-    deck = {}
+    dealer_hand = {},
+    dealer_total = 0,
+    player_hand = {},
+    player_total = 0,
+    deck = {},
     win = nil
 }
 
@@ -22,11 +22,10 @@ end
 
 function Blackjack:hit(hand)
     card = rnd(Blackjack.deck)
-    add(hand, card)
-    del(deck, card)
     player_total += card.value
+    add(hand, card)
+    del(Blackjack.deck, card)
     if player_total > 21 do
-        print('LOSE', gs_x, gs_y)
         sfx(2)
     end
 end

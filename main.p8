@@ -12,11 +12,11 @@ function _init()
 	pq('NEW')
 	Slots:init()
 	turtle_square = Turtle:init()
-	gs3 = GameSquare:new({}, 2, 1, 64, {}, 64, 0, 'test3', 60)
+	blackjack_square = Blackjack:init()
 	gs4 = GameSquare:new({}, 2, 2, 64, {}, 64, 64, 'test4', 60)
 	highlighted_square = slots_square
 	row1 = {slots_square, turtle_square}
-	row2 = {gs3, gs4}
+	row2 = {blackjack_square, gs4}
 	add(game_squares, row1)
 	add(game_squares, row2)
 	-- create_deck()
