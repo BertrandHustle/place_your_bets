@@ -13,6 +13,7 @@ function _init()
 	Slots:init()
 	turtle_square = Turtle:init()
 	blackjack_square = Blackjack:init()
+	--pq(blackjack_square)
 	gs4 = GameSquare:new({}, 2, 2, 64, {}, 64, 64, 'test4', 60)
 	highlighted_square = slots_square
 	row1 = {slots_square, turtle_square}

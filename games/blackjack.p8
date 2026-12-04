@@ -8,7 +8,7 @@ Blackjack = {
 }
 
 bgs_x = 64
-bgs_y = 64
+bgs_y = 0
 
 function Blackjack:render()
     x_offset = 8
@@ -22,10 +22,9 @@ function Blackjack:render()
 end
 
 function Blackjack:init()
-    pq(bgs_x)
     bet_button = Button:new(Blackjack.place_bet, 15, bgs_x+12, bgs_y+48)
-    hit_button = Button:new(Blackjack.hit, 14, bgs_x+24, bgs_y+48)
-    stay_button = Button:new(Blackjack.stay, 14, bgs_x+36, bgs_y+48)
+    hit_button = Button:new(Blackjack.hit, 29, bgs_x+24, bgs_y+48)
+    stay_button = Button:new(Blackjack.stay, 30, bgs_x+36, bgs_y+48)
 
     buttons = {bet_button, hit_button, stay_button}
 

@@ -25,6 +25,7 @@ end
 
 function select_button(selected_square)
 	ix = selected_square.selected_button_ix
+	pq(selected_square)
 	len = #selected_square.buttons
 	if btnp(0) or btnp(1) then
 		selected_square.buttons[ix].highlighted = false
